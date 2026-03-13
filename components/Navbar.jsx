@@ -7,7 +7,6 @@ const Navbar = () => {
     const { t, i18n } = useTranslation();
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-    console.log(i18n);
     //funcao para trocar o idioma
     const changeLanguage = (lang) => {
         i18n.changeLanguage(lang);
